@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Projects — Abdulhakim Ibrahim</title>
+<meta name="description" content="Selected machine learning, robotics, and data science projects by Abdulhakim Ibrahim.">
+<link rel="stylesheet" href="assets/css/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "name": "Projects by Abdulhakim Ibrahim",
+  "hasPart": [
+    {
+      "@type": "CreativeWork",
+      "name": "Autonomous Obstacle-Avoiding Wheelchair",
+      "description": "Autonomous navigation system bridging ROS2/Gazebo simulation and a physical hardware build. Uses YOLOv8 for obstacle detection and DQN reinforcement learning for navigation, with a custom-fabricated w",
+      "dateCreated": "2025-09"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Deep Learning Image Classifier (COEN543)",
+      "description": "MobileNetV3-Small with Efficient Channel Attention (ECA) for 4-class image classification on a ~9,887 image dataset. Best configuration placed ECA additively after feature blocks 4, 7, and 11 with Cos",
+      "dateCreated": "2025-05"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Machine Learning for Smart Farming",
+      "description": "Helped farmers choose the best crop under budget constraints and identified the single soil feature with the strongest predictive power for crop classification.",
+      "dateCreated": "2025-02"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "FraudGuard: Credit Card Transaction Anomaly Detection",
+      "description": "Capstone project of my Machine Learning Scientist track. Built a two-stage fraud detection system for an extremely imbalanced dataset, addressing both missed fraud (false negatives) and incorrectly fl",
+      "dateCreated": "2024-11"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Production-Ready Abstractive Text Summarization",
+      "description": "Built a production-ready abstractive summarization pipeline using Hugging Face Transformers (T5) for a real-world use case at a digital media startup, generating concise 2-sentence summaries from long",
+      "dateCreated": "2024-08"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Predicting DVD Rental Duration",
+      "description": "Regression-based project helping a DVD rental company improve inventory planning and operational efficiency through rental duration prediction.",
+      "dateCreated": "2024-05"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Clustering Penguins in Antarctica",
+      "description": "Unsupervised learning on real-world ecological data collected by Dr. Kristen Gorman and the Palmer Station, Antarctica LTER, to uncover natural groupings in penguin populations.",
+      "dateCreated": "2024-03"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "AcademiQ Risk \u2014 Student Performance Prediction System",
+      "description": "A student risk dashboard for lecturers that flags at-risk students from academic and contextual indicators. Lecturers can register cohorts, run risk predictions per student, and review confidence-scor",
+      "dateCreated": "2026-05"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Crypto Watcher",
+      "description": "A Make.com automation scenario that watches crypto prices via webhook, fetches live data over HTTP, and routes price-up and pull-down alerts to two separate Telegram channels while logging each event ",
+      "dateCreated": "2026-02"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Client Onboarding Workflow Automation",
+      "description": "An n8n workflow that automates client onboarding: a Google Sheets trigger merges and edits new client records, creates them in Asana across automation, data-analysis, and cloud-migration request types",
+      "dateCreated": "2026-02"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Automated Employee Time-Off Management",
+      "description": "An Airtable-based HR system that tracks employee time-off requests and available days across departments, with a Manager's Console for reviewing each request's dates and reason, and approving or rejec",
+      "dateCreated": "2026-02"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Sentiment Monitoring & Alert Automation",
+      "description": "An n8n workflow that pulls fresh search results on a schedule, runs each item through a JavaScript sentiment classifier, and routes positive, negative, and neutral results to Airtable and Google Sheet",
+      "dateCreated": "2025-09"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Kaya Na \u2014 Mobile Marketplace App",
+      "description": "A mobile marketplace app built end-to-end in Kotlin, covering both the Android front end and backend. Features a category grid for browsing, plus dedicated cart and storefront sections for buyers and ",
+      "dateCreated": "2025-05"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site-header">
+  <nav class="nav-bar" aria-label="Primary">
+    <a class="brand" href="index.html">Abdulhakim<span>.</span>Ibrahim</a>
+    <input type="checkbox" id="nav-toggle">
+    <label for="nav-toggle" class="nav-toggle-label" aria-label="Toggle navigation">
+      <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+    </label>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="education.html">Education</a></li>
+      <li><a href="skills.html">Skills</a></li>
+      <li><a href="projects.html" aria-current="page">Projects</a></li>
+      <li><a href="hobbies.html">Hobbies</a></li>
+      <li><a href="cv.html">CV</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+<main>
+<section class="hero" style="padding:72px 0 48px;">
+  <div class="container">
+    <h1>Projects</h1>
+  </div>
+</section>
+
+<section class="block">
+  <div class="container">
+    <div class="grid">
+      <div class="card">
+        <img class="project-shot" src="assets/images/project-wheelchair.jpg" alt="Autonomous Obstacle-Avoiding Wheelchair" loading="lazy">
+        <span class="meta">Robotics / Reinforcement Learning · 2025-09</span>
+        <h3>Autonomous Obstacle-Avoiding Wheelchair</h3>
+        <p>Autonomous navigation system bridging ROS2/Gazebo simulation and a physical hardware build. Uses YOLOv8 for obstacle detection and DQN reinforcement learning for navigation, with a custom-fabricated wheelchair chassis and a hardware stack including motor drivers and ultrasonic sensors.</p>
+        <div class="pill-row"><span class="pill">ROS2</span><span class="pill">Gazebo</span><span class="pill">YOLOv8</span><span class="pill">DQN</span><span class="pill">Hardware Build</span></div>
+      </div>
+      <div class="card">
+        <img class="project-shot" src="assets/images/projects/academiq-risk.png" alt="AcademiQ Risk — Student Performance Prediction System" loading="lazy">
+        <span class="meta">Web App / Machine Learning · 2026-05</span>
+        <h3>AcademiQ Risk: Student Performance Prediction System</h3>
+        <p>A student risk dashboard for lecturers that flags at-risk students from academic and contextual indicators. Lecturers can register cohorts, run risk predictions per student, and review confidence-scored High/Medium/Low risk classifications with a searchable, filterable dashboard. Includes separate lecturer and admin flows for managing cohorts and reviewing cases.</p>
+        <div class="pill-row"><span class="pill">Machine Learning</span><span class="pill">Web App</span><span class="pill">Education</span></div>
+      </div>
+      <div class="card">
+        <img class="project-shot" src="assets/images/projects/crypto-watcher.png" alt="Crypto Watcher" loading="lazy">
+        <span class="meta">Automation / No-Code · 2026-02</span>
+        <h3>Crypto Watcher</h3>
+        <p>A Make.com automation scenario that watches crypto prices via webhook, fetches live data over HTTP, and routes price-up and pull-down alerts to two separate Telegram channels while logging each event as a new row in Supabase.</p>
+        <div class="pill-row"><span class="pill">Make.com</span><span class="pill">Telegram Bot</span><span class="pill">Supabase</span><span class="pill">Automation</span></div>
+      </div>
+      <div class="card">
+        <img class="project-shot" src="assets/images/projects/client-onboarding.png" alt="Client Onboarding Workflow Automation" loading="lazy">
+        <span class="meta">Automation / No-Code · 2026-02</span>
+        <h3>Client Onboarding Workflow Automation</h3>
+        <p>An n8n workflow that automates client onboarding: a Google Sheets trigger merges and edits new client records, creates them in Asana across automation, data-analysis, and cloud-migration request types, generates dedicated Contacts/Assets/Reports folders, and sends confirmation messages back to the team.</p>
+        <div class="pill-row"><span class="pill">n8n</span><span class="pill">Asana API</span><span class="pill">Google Sheets</span><span class="pill">Automation</span></div>
+      </div>
+      <div class="card">
+        <img class="project-shot" src="assets/images/projects/employee-timeoff.png" alt="Automated Employee Time-Off Management" loading="lazy">
+        <span class="meta">Automation / No-Code · 2026-02</span>
+        <h3>Automated Employee Time-Off Management</h3>
+        <p>An Airtable-based HR system that tracks employee time-off requests and available days across departments, with a Manager's Console for reviewing each request's dates and reason, and approving or rejecting them directly against employee and manager records.</p>
+        <div class="pill-row"><span class="pill">Airtable</span><span class="pill">HR Automation</span><span class="pill">Workflow Design</span></div>
+      </div>
+      <div class="card">
+        <img class="project-shot" src="assets/images/projects/sentiment-monitor.png" alt="Sentiment Monitoring & Alert Automation" loading="lazy">
+        <span class="meta">Automation / NLP · 2025-09</span>
+        <h3>Sentiment Monitoring & Alert Automation</h3>
+        <p>An n8n workflow that pulls fresh search results on a schedule, runs each item through a JavaScript sentiment classifier, and routes positive, negative, and neutral results to Airtable and Google Sheets, with a Telegram notification sent for flagged items.</p>
+        <div class="pill-row"><span class="pill">n8n</span><span class="pill">Sentiment Analysis</span><span class="pill">Telegram Bot</span><span class="pill">Automation</span></div>
+      </div>
+      <div class="card">
+        <img class="project-shot" src="assets/images/projects/kaya-na.png" alt="Kaya Na — Mobile Marketplace App" loading="lazy">
+        <span class="meta">Mobile Development · 2025-05</span>
+        <h3>Kaya Na: Mobile Marketplace App</h3>
+        <p>A mobile marketplace app built end-to-end in Kotlin, covering both the Android front end and backend. Features a category grid for browsing, plus dedicated cart and storefront sections for buyers and sellers.</p>
+        <div class="pill-row"><span class="pill">Kotlin</span><span class="pill">Android</span><span class="pill">Mobile Development</span><span class="pill">Backend</span></div>
+      </div>
+      <div class="card">
+        
+        <span class="meta">Deep Learning / Computer Vision · 2025-05</span>
+        <h3>Deep Learning Image Classifier (COEN543)</h3>
+        <p>MobileNetV3-Small with Efficient Channel Attention (ECA) for 4-class image classification on a ~9,887 image dataset. Best configuration placed ECA additively after feature blocks 4, 7, and 11 with CosineAnnealingWarmRestarts scheduling, achieving ~68% validation accuracy.</p>
+        <div class="pill-row"><span class="pill">PyTorch</span><span class="pill">MobileNetV3</span><span class="pill">Attention Mechanisms</span></div>
+      </div>
+      <div class="card">
+        
+        <span class="meta">Applied Machine Learning · 2025-02</span>
+        <h3>Machine Learning for Smart Farming</h3>
+        <p>Helped farmers choose the best crop under budget constraints and identified the single soil feature with the strongest predictive power for crop classification.</p>
+        <div class="pill-row"><span class="pill">scikit-learn</span><span class="pill">Feature Selection</span><span class="pill">Agriculture</span></div>
+      </div>
+      <div class="card">
+        
+        <span class="meta">Applied Machine Learning / FinTech · 2024-11</span>
+        <h3>FraudGuard: Credit Card Transaction Anomaly Detection</h3>
+        <p>Capstone project of my Machine Learning Scientist track. Built a two-stage fraud detection system for an extremely imbalanced dataset, addressing both missed fraud (false negatives) and incorrectly flagged legitimate customers (false positives). The pipeline covers data preprocessing and scaling, class-imbalance handling, and an XGBoost ensemble model, with decision thresholds tuned beyond the default to reflect real business costs, first capturing nearly all suspicious transactions, then filtering to high-confidence fraud to improve precision while preserving recall.</p>
+        <div class="pill-row"><span class="pill">XGBoost</span><span class="pill">Imbalanced Data</span><span class="pill">Anomaly Detection</span><span class="pill">FinTech</span></div>
+      </div>
+      <div class="card">
+        
+        <span class="meta">Natural Language Processing · 2024-08</span>
+        <h3>Production-Ready Abstractive Text Summarization</h3>
+        <p>Built a production-ready abstractive summarization pipeline using Hugging Face Transformers (T5) for a real-world use case at a digital media startup, generating concise 2-sentence summaries from long-form Nigerian news articles for mobile notification feeds. Implemented a text-to-text pipeline with the "summarize:" task prefix, preprocessed and tokenized long articles with proper padding/truncation, and compared Greedy Search against Beam Search (num_beams=5) decoding strategies. Evaluated output quality with ROUGE-1 and ROUGE-L against a human-written gold standard Beam Search produced more coherent, less repetitive summaries and was chosen for production.</p>
+        <div class="pill-row"><span class="pill">Hugging Face</span><span class="pill">T5</span><span class="pill">NLP</span><span class="pill">ROUGE Evaluation</span></div>
+      </div>
+      <div class="card">
+        
+        <span class="meta">Regression / Data Science · 2024-05</span>
+        <h3>Predicting DVD Rental Duration</h3>
+        <p>Regression-based project helping a DVD rental company improve inventory planning and operational efficiency through rental duration prediction.</p>
+        <div class="pill-row"><span class="pill">Regression</span><span class="pill">Data Science</span></div>
+      </div>
+      <div class="card">
+        
+        <span class="meta">Unsupervised Learning · 2024-03</span>
+        <h3>Clustering Penguins in Antarctica</h3>
+        <p>Unsupervised learning on real-world ecological data collected by Dr. Kristen Gorman and the Palmer Station, Antarctica LTER, to uncover natural groupings in penguin populations.</p>
+        <div class="pill-row"><span class="pill">Clustering</span><span class="pill">Unsupervised Learning</span><span class="pill">Ecology</span></div>
+      </div>
+      
+    </div>
+  </div>
+</section>
+
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="col">
+        <h4>Abdulhakim Ibrahim</h4>
+        <p>Computer Engineering student, Ahmadu Bello University, Zaria, Nigeria.</p>
+      </div>
+      <div class="col">
+        <h4>Navigate</h4>
+        <a href="about.html">About Me</a>
+        <a href="projects.html">Projects</a>
+        <a href="cv.html">CV</a>
+      </div>
+      <div class="col">
+        <h4>Contact</h4>
+        <a href="mailto:ai4423392@gmail.com">ai4423392@gmail.com</a>
+        <a href="tel:+2349073064310">+234 907 306 4310</a>
+        <a href="https://www.linkedin.com/in/abdulhakim-ibrahim-6030092b3/">LinkedIn</a>
+      </div>
+    </div>
+    <p class="copyright">© 2026 Abdulhakim Ibrahim. All rights reserved.</p>
+  </div>
+</footer>
+</body>
+</html>
