@@ -1,0 +1,11 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "editor-browser",
+            "request": "launch",
+            "name": "Open about.html",
+            "url": "file:///home/ghost/Videos/RustDesk/final%20web%20programming%20%20portfolio%20website%20%281%29/portfolio/about.html"
+        }
+    ]
+}

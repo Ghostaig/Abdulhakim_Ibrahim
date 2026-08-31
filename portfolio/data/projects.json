@@ -1,0 +1,180 @@
+{
+  "projects": [
+    {
+      "id": "p001",
+      "title": "Autonomous Obstacle-Avoiding Wheelchair",
+      "date": "2025-09",
+      "category": "Robotics / Reinforcement Learning",
+      "description": "Autonomous navigation system bridging ROS2/Gazebo simulation and a physical hardware build. Uses YOLOv8 for obstacle detection and DQN reinforcement learning for navigation, with a custom-fabricated wheelchair chassis and a hardware stack including motor drivers and ultrasonic sensors.",
+      "image_url": "assets/images/project-wheelchair.jpg",
+      "tags": [
+        "ROS2",
+        "Gazebo",
+        "YOLOv8",
+        "DQN",
+        "Hardware Build"
+      ]
+    },
+    {
+      "id": "p008",
+      "title": "AcademiQ Risk \u2014 Student Performance Prediction System",
+      "date": "2026-05",
+      "category": "Web App / Machine Learning",
+      "description": "A student risk dashboard for lecturers that flags at-risk students from academic and contextual indicators. Lecturers can register cohorts, run risk predictions per student, and review confidence-scored High/Medium/Low risk classifications with a searchable, filterable dashboard. Includes separate lecturer and admin flows for managing cohorts and reviewing cases.",
+      "image_url": "assets/images/projects/academiq-risk.png",
+      "tags": [
+        "Machine Learning",
+        "Web App",
+        "Education"
+      ]
+    },
+    {
+      "id": "p009",
+      "title": "Crypto Watcher",
+      "date": "2026-02",
+      "category": "Automation / No-Code",
+      "description": "A Make.com automation scenario that watches crypto prices via webhook, fetches live data over HTTP, and routes price-up and pull-down alerts to two separate Telegram channels while logging each event as a new row in Supabase.",
+      "image_url": "assets/images/projects/crypto-watcher.png",
+      "tags": [
+        "Make.com",
+        "Telegram Bot",
+        "Supabase",
+        "Automation"
+      ]
+    },
+    {
+      "id": "p010",
+      "title": "Client Onboarding Workflow Automation",
+      "date": "2026-02",
+      "category": "Automation / No-Code",
+      "description": "An n8n workflow that automates client onboarding: a Google Sheets trigger merges and edits new client records, creates them in Asana across automation, data-analysis, and cloud-migration request types, generates dedicated Contacts/Assets/Reports folders, and sends confirmation messages back to the team.",
+      "image_url": "assets/images/projects/client-onboarding.png",
+      "tags": [
+        "n8n",
+        "Asana API",
+        "Google Sheets",
+        "Automation"
+      ]
+    },
+    {
+      "id": "p011",
+      "title": "Automated Employee Time-Off Management",
+      "date": "2026-02",
+      "category": "Automation / No-Code",
+      "description": "An Airtable-based HR system that tracks employee time-off requests and available days across departments, with a Manager's Console for reviewing each request's dates and reason, and approving or rejecting them directly against employee and manager records.",
+      "image_url": "assets/images/projects/employee-timeoff.png",
+      "tags": [
+        "Airtable",
+        "HR Automation",
+        "Workflow Design"
+      ]
+    },
+    {
+      "id": "p012",
+      "title": "Sentiment Monitoring & Alert Automation",
+      "date": "2025-09",
+      "category": "Automation / NLP",
+      "description": "An n8n workflow that pulls fresh search results on a schedule, runs each item through a JavaScript sentiment classifier, and routes positive, negative, and neutral results to Airtable and Google Sheets, with a Telegram notification sent for flagged items.",
+      "image_url": "assets/images/projects/sentiment-monitor.png",
+      "tags": [
+        "n8n",
+        "Sentiment Analysis",
+        "Telegram Bot",
+        "Automation"
+      ]
+    },
+    {
+      "id": "p013",
+      "title": "Kaya Na \u2014 Mobile Marketplace App",
+      "date": "2025-05",
+      "category": "Mobile Development",
+      "description": "A mobile marketplace app built end-to-end in Kotlin, covering both the Android front end and backend. Features a category grid for browsing, plus dedicated cart and storefront sections for buyers and sellers.",
+      "image_url": "assets/images/projects/kaya-na.png",
+      "tags": [
+        "Kotlin",
+        "Android",
+        "Mobile Development",
+        "Backend"
+      ]
+    },
+    {
+      "id": "p002",
+      "title": "Deep Learning Image Classifier (COEN543)",
+      "date": "2025-05",
+      "category": "Deep Learning / Computer Vision",
+      "description": "MobileNetV3-Small with Efficient Channel Attention (ECA) for 4-class image classification on a ~9,887 image dataset. Best configuration placed ECA additively after feature blocks 4, 7, and 11 with CosineAnnealingWarmRestarts scheduling, achieving ~68% validation accuracy.",
+      "image_url": "assets/images/project-classifier.jpg",
+      "tags": [
+        "PyTorch",
+        "MobileNetV3",
+        "Attention Mechanisms"
+      ]
+    },
+    {
+      "id": "p003",
+      "title": "Machine Learning for Smart Farming",
+      "date": "2025-02",
+      "category": "Applied Machine Learning",
+      "description": "Helped farmers choose the best crop under budget constraints and identified the single soil feature with the strongest predictive power for crop classification.",
+      "image_url": "assets/images/project-farming.jpg",
+      "tags": [
+        "scikit-learn",
+        "Feature Selection",
+        "Agriculture"
+      ]
+    },
+    {
+      "id": "p004",
+      "title": "FraudGuard: Credit Card Transaction Anomaly Detection",
+      "date": "2024-11",
+      "category": "Applied Machine Learning / FinTech",
+      "description": "Capstone project of my Machine Learning Scientist track. Built a two-stage fraud detection system for an extremely imbalanced dataset, addressing both missed fraud (false negatives) and incorrectly flagged legitimate customers (false positives). The pipeline covers data preprocessing and scaling, class-imbalance handling, and an XGBoost ensemble model, with decision thresholds tuned beyond the default to reflect real business costs \u2014 first capturing nearly all suspicious transactions, then filtering to high-confidence fraud to improve precision while preserving recall.",
+      "image_url": "assets/images/project-fraudguard.jpg",
+      "tags": [
+        "XGBoost",
+        "Imbalanced Data",
+        "Anomaly Detection",
+        "FinTech"
+      ]
+    },
+    {
+      "id": "p005",
+      "title": "Production-Ready Abstractive Text Summarization",
+      "date": "2024-08",
+      "category": "Natural Language Processing",
+      "description": "Built a production-ready abstractive summarization pipeline using Hugging Face Transformers (T5) for a real-world use case at a digital media startup, generating concise 2-sentence summaries from long-form Nigerian news articles for mobile notification feeds. Implemented a text-to-text pipeline with the \"summarize:\" task prefix, preprocessed and tokenized long articles with proper padding/truncation, and compared Greedy Search against Beam Search (num_beams=5) decoding strategies. Evaluated output quality with ROUGE-1 and ROUGE-L against a human-written gold standard \u2014 Beam Search produced more coherent, less repetitive summaries and was chosen for production.",
+      "image_url": "assets/images/project-summarizer.jpg",
+      "tags": [
+        "Hugging Face",
+        "T5",
+        "NLP",
+        "ROUGE Evaluation"
+      ]
+    },
+    {
+      "id": "p006",
+      "title": "Predicting DVD Rental Duration",
+      "date": "2024-05",
+      "category": "Regression / Data Science",
+      "description": "Regression-based project helping a DVD rental company improve inventory planning and operational efficiency through rental duration prediction.",
+      "image_url": "assets/images/project-dvd.jpg",
+      "tags": [
+        "Regression",
+        "Data Science"
+      ]
+    },
+    {
+      "id": "p007",
+      "title": "Clustering Penguins in Antarctica",
+      "date": "2024-03",
+      "category": "Unsupervised Learning",
+      "description": "Unsupervised learning on real-world ecological data collected by Dr. Kristen Gorman and the Palmer Station, Antarctica LTER, to uncover natural groupings in penguin populations.",
+      "image_url": "assets/images/project-penguins.jpg",
+      "tags": [
+        "Clustering",
+        "Unsupervised Learning",
+        "Ecology"
+      ]
+    }
+  ]
+}
